@@ -31,5 +31,6 @@ Aplikacja jest (portable) gotowa do użycia – nie wymaga instalacji dodatkowyc
 
 * Program może być flagowany przez antywirusy, czasem może to wymagać wyłączenie ochrony antywirusowej.
 * Przy pierwszym uruchomieniu lub zmianie ustawień program automatycznie utworzy w swoim folderze plik `settings.json`, w którym przechowuje Twoje dane.
+* W czasie aktywności można wprowadzać wartości z kropką (np. 1.4).
 * Program łączy się wyłącznie lokalnie z uruchomionym klientem Discorda na Twoim komputerze.
 * Program po zwykłym zamknięciu minimalizuje się do pasku zadań, należy go wyłączyć w pełni.
