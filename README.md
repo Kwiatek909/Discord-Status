@@ -2,12 +2,12 @@
 
 Prosty program dla systemu Windows, który pozwala ustawić i na żywo aktualizować własny status **Discord Rich Presence** w Twoim profilu.
 
-Aplikacja jest gotowa do użycia – nie wymaga instalacji ani dodatkowych programów. Wystarczy pobrać i uruchomić plik `.exe`.
+Aplikacja jest (portable) gotowa do użycia – nie wymaga instalacji dodatkowych programów. Wystarczy pobrać i uruchomić plik `.exe`.
 
 ## Główne funkcje
 
 * **Własny status na Discordzie** – ustaw główną aktywność (`details`) oraz dodatkowy opis (`state`).
-* **Obsługa grafik** – dodaj dużą i małą grafikę (przez bezpośredni link `https://...` lub nazwę assetu z aplikacji) wraz z własnym tekstem po najechaniu kursorem.
+* **Obsługa grafik** – dodaj dużą i małą grafikę (przez bezpośredni link `https://...`) wraz z własnym tekstem po najechaniu kursorem.
 * **Licznik czasu aktywności** – wybierz jeden z trzech trybów:
   * **Brak** – status wyświetla się bez zegara,
   * **Czas od startu** – liczy czas od momentu kliknięcia *START* (z możliwością dodania przesunięcia w minutach, np. aby status wyglądał, jakby trwał już od jakiegoś czasu),
@@ -18,7 +18,7 @@ Aplikacja jest gotowa do użycia – nie wymaga instalacji ani dodatkowych progr
 
 ## Jak uruchomić i używać?
 
-1. Pobierz program i wypakuj go do wybranego folderu *(jeśli w paczce znajduje się folder `graphics`, zachowaj go obok pliku `.exe`)*.
+1. Pobierz program i zrób dla niego folder razem z `/graphics` (tam będą tworzyć się pliki).
 2. Upewnij się, że masz uruchomioną aplikację **Discord** na komputerze.
 3. Uruchom plik **`Discord Rich Presence - Kwiatek.exe`**.
 4. Wejdź na [Discord Developer Portal](https://discord.com/developers/applications), utwórz nową aplikację (jej nazwa będzie wyświetlana jako tytuł gry/aktywności na Discordzie) i skopiuj **Application ID**.
@@ -29,5 +29,7 @@ Aplikacja jest gotowa do użycia – nie wymaga instalacji ani dodatkowych progr
 
 ## Uwagi
 
+* Program może być flagowany przez antywirusy, czasem może to wymagać wyłączenie ochrony antywirusowej.
 * Przy pierwszym uruchomieniu lub zmianie ustawień program automatycznie utworzy w swoim folderze plik `settings.json`, w którym przechowuje Twoje dane.
 * Program łączy się wyłącznie lokalnie z uruchomionym klientem Discorda na Twoim komputerze.
+* Program po zwykłym zamknięciu minimalizuje się do pasku zadań, należy go wyłączyć w pełni.
